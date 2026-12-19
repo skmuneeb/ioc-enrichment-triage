@@ -1,0 +1,6 @@
+.ioc_cache.json
+ioc_report.*
+__pycache__/
+.venv/
+.env
+*.pyc

@@ -1,0 +1,6 @@
+# One IOC per line. Defanged values (hxxp, [.]) are accepted.
+8.8.8.8
+185.220.101.1
+example.com
+hxxp://malicious-example[.]com/login
+44d88612fea8a8f36de82e1278abb02f
